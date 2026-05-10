@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+  - name: InfraForge Website
+    url: https://infraforge.agency
+    about: Learn more about InfraForge services.
+  - name: Security Report
+    url: mailto:security@infraforge.agency
+    about: Report security vulnerabilities privately.
+    
