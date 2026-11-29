@@ -2,7 +2,7 @@
 
 This repository contains public GitHub organization defaults, community health files, and profile content for InfraForge.
 
-InfraForge helps SaaS teams build, stabilize, secure, and scale cloud infrastructure with a focus on DevOps, Kubernetes, Terraform, CI/CD, GitOps, and production reliability.
+InfraForge is a cloud and DevOps company. We build, secure and look after cloud infrastructure for software teams and for agencies and security firms, and we set up websites, domains and email for small businesses.
 
 ## What this repository controls
 
@@ -14,17 +14,15 @@ InfraForge helps SaaS teams build, stabilize, secure, and scale cloud infrastruc
 
 ## About InfraForge
 
-InfraForge is a cloud and DevOps engineering agency focused on:
+Our work covers:
 
-- Cloud infrastructure architecture
-- Kubernetes platform engineering
-- Terraform and infrastructure as code
-- CI/CD automation
-- GitOps workflows
-- Production reliability
-- Cloud cost optimization
-- Security posture improvement
+- First cloud setups, built right from day one
+- Fixes for fragile deployments, clusters, pipelines and repeating incidents
+- Monthly support and upkeep
+- Security and compliance work
+- Migrations between clouds, accounts and platforms
+- Cloud costs traced to their cause and brought down
 
 For more information, visit:
 
-https://infraforge.agency
+https://infraforge.agency/

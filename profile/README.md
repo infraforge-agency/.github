@@ -1,60 +1,37 @@
 # InfraForge
 
-**Cloud infrastructure. DevOps automation. Production reliability.**
+**We build, secure and look after the cloud your business runs on.**
 
-InfraForge helps SaaS teams build, stabilize, secure, and scale cloud-native systems without turning their infrastructure into a haunted forest.
+InfraForge is a cloud and DevOps company. We set up new cloud environments, fix what is broken, provide monthly support, handle security and compliance work, migrate systems, and bring cloud bills under control. For small businesses we set up websites, domains and email.
 
-We specialize in infrastructure that needs to be reliable, repeatable, observable, and ready for real production pressure.
+## Who we work with
 
-## What we do
+- **Software teams:** startups and product teams without a DevOps engineer, or with one who needs a hand.
+- **Agencies and security firms** whose clients need cloud work done. We do it under their name or alongside them.
+- **Small businesses** that need their website, domain and email set up and working.
 
-- Cloud infrastructure architecture
-- Kubernetes platform engineering
-- Terraform and infrastructure as code
-- CI/CD pipeline automation
-- GitOps implementation
-- Cloud cost optimization
-- Observability and monitoring
-- Security posture improvement
-- Incident recovery and production stabilization
+## Where you might be starting from
 
-## Core technologies
-
-- AWS, Google Cloud, Azure, DigitalOcean
-- Kubernetes, EKS, GKE, AKS, K3s
-- Terraform, Terragrunt, Ansible, Helm
-- GitHub Actions, GitLab CI, CircleCI, Jenkins
-- Argo CD, Flux CD
-- Prometheus, Grafana, Loki, ELK/EFK
-- Docker, Linux, NGINX, Cloudflare
-
-## Who we help
-
-We work with SaaS teams, product companies, startups, and technical founders who need stronger infrastructure without hiring a full internal platform team too early.
-
-Typical problems we solve:
-
-- Deployments are slow or fragile
-- Cloud bills are increasing without clarity
-- Kubernetes exists, but nobody fully trusts it
-- Infrastructure is manually configured and undocumented
-- CI/CD pipelines break too often
-- Monitoring exists, but alerts are noisy or useless
-- Production incidents keep repeating
+- **Starting from scratch:** a first cloud setup, built right from day one.
+- **Something is broken:** fragile deployments, a cluster nobody trusts, pipelines that fail, incidents that repeat.
+- **Help every month:** ongoing support and upkeep.
+- **Security or an audit:** findings fixed in your cloud, with evidence your auditor can use.
+- **Moving somewhere new:** migrations between clouds, accounts and platforms.
+- **The bill keeps growing:** costs traced to their cause and brought down.
 
 ## How we work
 
-We focus on practical infrastructure outcomes:
+You tell us what you need, and we look before we change anything. You get a plan, we do the work, we check that it works, and we hand it over with documentation. Changes go in through infrastructure as code where possible, with their impact understood before anything is applied.
 
-1. Audit the current setup
-2. Identify risks, bottlenecks, and waste
-3. Build a clear remediation plan
-4. Implement improvements safely
-5. Document and hand over cleanly
+## Clouds and tools
 
-No theater. No buzzword soup. Just systems that behave under pressure.
+- AWS, Google Cloud, Azure, DigitalOcean
+- Kubernetes (EKS, GKE, AKS, K3s), Helm, Argo CD
+- Terraform, Ansible
+- GitHub Actions, GitLab CI, CircleCI, Jenkins
+- Prometheus, Grafana, Loki, ELK
+- Docker, Linux, NGINX, Cloudflare
 
 ## Contact
 
-Website: https://infraforge.agency  
-GitHub: https://github.com/infraforge-agency
+Website: https://infraforge.agency/
