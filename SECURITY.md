@@ -1,7 +1,5 @@
 # Security Policy
 
-InfraForge takes security seriously.
-
 If you discover a vulnerability, exposed secret, misconfiguration, or other security concern in any InfraForge-managed repository, please report it responsibly.
 
 ## Reporting a vulnerability

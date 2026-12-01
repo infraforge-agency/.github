@@ -30,5 +30,3 @@ For Terraform, Kubernetes, CI/CD, or cloud changes, include:
 - Expected impact
 - Rollback path
 - Validation steps
-
-Production infrastructure is not a playground. Treat every change like future-you will be paged at 3 AM.
